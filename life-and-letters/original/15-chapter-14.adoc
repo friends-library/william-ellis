@@ -40,7 +40,7 @@ Dear Friend, William Ellis;
 In a measure of that universal Spirit of love and
 life which it hath pleased the Lord to visit us withal,
 by which Spirit we shall be and are near and dear one unto another,
-so that neither sea nor land can prevent the Sowings forth
+so that neither sea nor land can prevent the flowings forth
 of it through the lovingkindness of a tender Father,
 my spirit hath often remembered the refreshing seasons
 we have had with thee when present with us.
@@ -296,14 +296,14 @@ he visited America as a minister in 1700, and again in 1714;
 and in 1723 he embarked with his family, with the intention of settling there;
 but he was taken ill soon after sailing, and died on the passage,
 making a peaceful close.
-Some time afterwards his widow became the wife of Samuel Preston.--[.book-title]#See American Memorials#,
+Some time afterwards his widow became the wife of Samuel Preston.--See [.book-title]#American Memorials#,
 page 118.
 
 [.embedded-content-document.letter]
 --
 
 [.letter-heading]
-John Tompkins to William Ellis.
+John Tomkins to William Ellis.
 
 [.signed-section-context-open]
 London, the 4th of 2nd mo. 1704.
@@ -572,7 +572,7 @@ edition 1846, as "`a worthy Friend, John Rodman by name.`"
 John Rodman to William Ellis.
 
 [.signed-section-context-open]
-New York, 21st of 11th mo. 1704.
+New York, 21st of 11th mo. 1704/05.
 
 [.salutation]
 Dear And Esteemed Friend, William Ellis;

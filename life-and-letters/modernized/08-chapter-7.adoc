@@ -48,7 +48,7 @@ letter, in this volume, from Samuel Carpenter, dated 1699.
 
 Caleb Pusey, who produced at this meeting the essay of a controversial work,
 was an emigrant from London, who had settled in Pennsylvania with his family in 1682;
-he is spoken of in Proud`'s [.book-title]#History of Pennsylvania#, Vol. I. page 837,
+he is spoken of in Proud`'s [.book-title]#History of Pennsylvania#, Vol. I. page 337,
 as having preserved part of the materials from which that work was composed;
 and as having been a man of good example, both in public and private life,
 and esteemed as a worthy Elder among his friends the Quakers.
@@ -256,13 +256,13 @@ Above all, seek for patience to bear what may fall to your lot,
 and wisdom to behave yourself properly, both in word and deed;
 and in due time the Lord will help you through.
 
-I received your letter with what you sent by Robert Haydook`'s ship, and was glad of it.
+I received your letter with what you sent by Robert Haydock`'s ship, and was glad of it.
 I have heard that Henry Coward is deceased, and George Myers also;
 but it will not yet enter my mind that George is deceased.
 You fall short of giving me account of the affairs of our meeting,
 and of the monthly-meeting, and whether you have got a meeting of public-friends or not.
 I think somebody might have sent me a few lines;
-but if the cares of this world and the love to it, drive me out of Friend`'s remembrance,
+but if the cares of this world and the love to it, drive me out of Friends`' remembrance,
 it is not so with me; for all my exercises, whether at sea or land,
 have not driven them out of my mind, nor prevented my hearty prayers for their welfare.
 Pray labour to bring the young people to a sense of the Truth,
@@ -451,7 +451,7 @@ P+++.+++ S. Thomas Story and Roger Gill are going to America.
 A Letter from William Ellis to the Friends appointed as Overseers of the Church at Airton.
 
 [.signed-section-context-open]
-Boston, in New England, 9th of 9th mo 1698.
+Boston, in New England, 9th of 9th mo. 1698.
 
 [.salutation]
 Kind Friends;
@@ -490,7 +490,7 @@ you advise such as are rich and have neither wives nor children,
 that they be much given to hospitality and to good works:
 the day is coming in which such must know that it is better
 to serve the Lord with their substance in their day,
-then to leave it to their brethren or brethren`'s children,
+than to leave it to their brethren or brethren`'s children,
 or to pretend to leave it to serve when they are gone.
 
 Let Friends meet often together, and with a free heart and a willing mind;

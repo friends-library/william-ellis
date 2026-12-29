@@ -108,7 +108,7 @@ Samuel Galloway.
 --
 
 [.letter-heading]
-John Tompkins to William Ellis
+John Tomkins to William Ellis
 
 [.signed-section-context-open]
 London, the 10th of the 12th mo. 1699.
@@ -182,7 +182,7 @@ and I think if any unruly walkers be among you, and of the female sex,
 there is a very good exhortation from our ancient Friend, dear George Fox,
 among the Epistles lately printed in one volume,
 of which I suppose every Monthly Meeting took a copy;
-it is to be found in the 868th folio, entitled,
+it is to be found in the 368th folio, entitled,
 "`An Encouragement to all the faithful Women`'s Meetings in the World, etc.`"
 It was written on purpose to quiet unruly spirits
 who were ready to make a mutiny in the church,
@@ -352,7 +352,7 @@ The register of his death is in 1710.
 --
 
 [.letter-heading]
-John Scarth to William Ellis
+Joseph Scarth to William Ellis
 
 [.signed-section-context-open]
 Whitby, the 6th of 1st mo. 1699.
@@ -501,7 +501,7 @@ and over your trades and trading, and over all superfluity in apparel,
 or whatsoever else;
 and as my travail was full as much in secret as I could utter with my speech,
 therefore my desire is,
-that all Friends may truly labour to bring Truth`'s testimony up over all that,
+that all Friends may truly labour to bring Truth`'s testimony up over all that
 would oppose it; and I do not doubt that in so doing,
 the Lord will descend upon you with multitudes of blessings,
 and they will rest upon you as dew upon the tender grass.
