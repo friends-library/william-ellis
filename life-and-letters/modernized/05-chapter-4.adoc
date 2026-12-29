@@ -177,7 +177,7 @@ and it was that which gave him victory, and made those mean weapons successful,
 to the bringing him gasping upon the earth, who defied the armies of the living God;
 and it was this Name, through faith in it, by which those of old,
 blunted the edge of their enemies`' sword, quenched the violence of fire,
-and put to flight the armies of the aliens: it was preaching in this Name which,
+and put to flight the armies of the aliens: it was preaching in this Name which
 was the cause that such multitudes were converted at once:
 it was this also which tamed the rough and cruel jailers,
 and so softened them towards their poor prisoners for the Truth,
@@ -217,18 +217,16 @@ John Tomkins.
 
 --
 
-Thomas Aldam, of Warmsworth or Warnsworth, near Doncaster,
-to whom the following letter was addressed,
-is said to have received the glad tidings of life and salvation,
-by the preaching of that eminent and faithful servant of Jesus Christ, George Fox,
-in the year 1651.
-He became an eminent minister among Friends,
-and was one of the first of their society who were
-imprisoned on a religious account in York Castle,
-by the high, but unchristian and unreasonable, professors of Christianity in that day.
-He died in 1660.
-See [.book-title]#Piety Promoted#, Vol.
-I+++.+++ Part 2.
+Thomas Aldam, to whom the following letter was addressed,
+was the second of that name who was a minister in the Society of Friends,
+at Warmsworth, near Doncaster: he was born about the year 1648,
+and became a minister in the twenty-fourth year of his age;
+he was a very serviceable man in the society,
+and was twice imprisoned for his faithfulness to the Lord.
+In his last illness he expressed a confidence, that "`through the mercy of God in Christ Jesus,
+he should have a place of rest in the world to come.`"
+He died in 1722, aged 74 years.
+See [.book-title]#Piety Promoted#, Part VIII.
 
 [.embedded-content-document.letter]
 --
@@ -394,10 +392,10 @@ William Ellis.
 --
 
 [.blurb]
-=== Memoranda of William Ellis
+=== Memoranda of William Ellis, Made at Sea
 
-_The 4th day of the 9th mo. 1697.
-Made at Sea._--Then was the time I left my country, and took my journey for London,
+_The 4th day of the 9th mo. 1697._--Then was the time I left my country,
+and took my journey for London,
 in order to visit Friends in America.
 I stayed in London till the 4th day of the 10th month following, and then went to Deal,
 near to Dover.
@@ -409,7 +407,7 @@ and about the same time another died and was cast over, and buried also in the s
 [.small-break]
 '''
 
-_The 7th day of the 11th mo. 1697._--
+_The 7th day of the 11th mo. 1697/98._--
 Now concerning Collections, let every one give freely of his substance;
 and let none complain of being overcharged, neither deny their substance to the church,
 neither say, I have but very little; but remember Ananias and Sapphira.
@@ -426,7 +424,7 @@ and the Lord will give the spirit of a sound mind to guide you in all your conce
 '''
 
 _The 9th day of the 11th mo.
-1697_--We had a meeting, and through deep travail of mind,
+1697/98_--We had a meeting, and through deep travail of mind,
 the Lord answered and filled my heart with the sense of the good things of his kingdom.
 And the night following, I awaked, when the seas tossed;
 and immediately a fresh feeling opened upon me that the Lord`'s power was over the seas,
@@ -503,7 +501,7 @@ Francis Plumstead.
 John Tomkins to Alice Ellis.
 
 [.signed-section-context-open]
-London, the 3rd of the 12th mo. 1697.
+London, the 3rd of the 12th mo. 1697/98.
 
 [.salutation]
 Dear Friend;
@@ -516,7 +514,7 @@ and which I doubt not but he will continue to use his utmost endeavours to promo
 And doubtless he shall not lose his reward, who so cheerfully can forsake wife, house,
 land, and all that is near and dear in this world, for Christ`'s sake and the Gospel`'s;
 and I am firmly persuaded also, that you will have a share of the same reward,
-who so cheerfully has given him up in this service,
+who so cheerfully have given him up in this service,
 as having regard to the carrying on of the good work which God has begun on the earth;
 believing that the Master, on whose errand he is gone, can preserve him in his journey,
 and bring him safe back again to you; or else, if He please to order it otherwise,
@@ -537,7 +535,7 @@ John Tomkins.
 William Ellis to His Wife
 
 [.signed-section-context-open]
-Maryland, the 22nd of the 1st mo. 1697.
+Maryland, the 22nd of the 1st mo. 1697/98.
 
 [.salutation]
 Dear and Loving Wife;
@@ -588,7 +586,7 @@ Fail not to send me a few lines with anything that is needful;
 and as to the present station you are in, hear all things, bear all things,
 and suffer all things; and in due time, if you faint not, you will overcome all things.
 I have abundance in my mind to say to you, but time fails,
-but I hope to write again in three or four months time.
+but I hope to write again in three or four months`' time.
 So with my love to Friends in general, I rest,
 
 [.signed-section-closing]
@@ -606,7 +604,7 @@ William Ellis.
 William Ellis to Thomas Aldam.
 
 [.signed-section-context-open]
-Maryland, the 22nd of 1st mo. 1691.
+Maryland, the 22nd of 1st mo. 1697/98.
 
 [.salutation]
 Dear Friend, whom I love in truth, and for the Truth`'s sake;
@@ -614,7 +612,7 @@ Dear Friend, whom I love in truth, and for the Truth`'s sake;
 These few lines I have written unto you, to let you and Friends know of my arrival,
 which was on the 14th instant.
 We had a long passage.
-Our ship had liken to have been wrecked on the Capes off Virginia,
+Our ship was nearly wrecked on the Capes off Virginia,
 with many apparent dangers, but escaped all; for which my heart is thankful to God.
 We are kindly received by Friends, and many other people,
 though we have not had many meetings yet.

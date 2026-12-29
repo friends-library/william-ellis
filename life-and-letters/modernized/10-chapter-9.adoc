@@ -23,7 +23,7 @@
 William Ellis to John Chanler.
 
 [.signed-section-context-open]
-Philadelphia, the 11th of 1st mo. 1698.
+Philadelphia, the 11th of 1st mo. 1698/99.
 
 [.salutation]
 My Kind Friend and Landlord;
@@ -75,7 +75,7 @@ William Ellis.
 William Ellis to Samuel Bound
 
 [.signed-section-context-open]
-Philadelphia, the 11th of the 1st mo. 1698.
+Philadelphia, the 11th of the 1st mo. 1698/99.
 
 [.salutation]
 Dear Friend, Samuel Bound;
@@ -149,7 +149,7 @@ page 160.
 Phineas Pemberton to William Ellis
 
 [.signed-section-context-open]
-The 18th of the 1st mo. 1695.
+The 18th of the 1st mo. 1698/99.
 
 [.salutation]
 Dear Friend, William Ellis;
@@ -191,7 +191,7 @@ Phineas Pemberton.
 William Gabbitus to William Ellis
 
 [.signed-section-context-open]
-Philadelphia, the 25th of 1st mo. 1698.
+Philadelphia, the 25th of 1st mo. 1698/99.
 
 [.salutation]
 Dear William,
@@ -253,7 +253,7 @@ William Gabbitus.
 John Tomkins to Alice Ellis.
 
 [.signed-section-context-open]
-London, the 10th of 12th mo. 1698.
+London, the 10th of 12th mo. 1698/99.
 
 [.salutation]
 Dear Friend,
@@ -313,7 +313,7 @@ and [.book-title]#Memoirs of Samuel Fothergill#, page 11.
 Gilbert Thompson to Alice Ellis
 
 [.signed-section-context-open]
-Sankey, the 28th of the 11th mo. 1698
+Sankey, the 28th of the 11th mo. 1698.
 
 [.salutation]
 Dear Friend, Alice Ellis;
@@ -713,7 +713,7 @@ Ed. 1818, page 102.
 --
 
 [.letter-heading]
-Richard Grove to William Ellis
+Richard Johns to William Ellis
 
 [.signed-section-context-open]
 Maryland, the 25th of the 4th mo. 1699.
